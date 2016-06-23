@@ -25,4 +25,4 @@ git push origin <branch name>
 ```
 5. Create a pull request. Go to [Rdygo](https://github.com/Minisis/RdyGo-service) and there should be a button near the top to create a pull request from your recently push branch. Add a good description with details about the change and submit the pull request.
 6. Your PR will automatically be announced on the Rdygo-devs Chat room (hipchat) 
-7. The review will review, merge and delete your branch from the github repro. Then your code is in master and will be deployed to the test environment shortly [Rdygo](http://service-rdygo.rhcloud.com/hello). Congratulations!
+7. The review will review, merge and delete your branch from the github repro. Then your code is in master and will be deployed to the test environment shortly [rdygo-service](http://service-rdygo.rhcloud.com/hello). Congratulations!
